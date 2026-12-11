@@ -46,5 +46,13 @@
   "بارش باران": {
     "en": "rain",
     "emoji": "☂️"
+  },
+  "مه رقیق": {
+    "en": "light fog",
+    "emoji": "🌁"
+  },
+  "کاهش ابر": {
+    "en": "clouds clearing",
+    "emoji": "🌤️"
   }
 }

@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Added
+
+- **Weather condition translations** for the two labels seen in the log but missing from `data/weather_conditions.json`: `مه رقیق` → light fog (🌁) and `کاهش ابر` → clouds clearing (🌤️). The file now covers every distinct condition in `weather_log`.
+
 ### Fixed
 
 - **Weather fetch crash on `صفر`** — IRIMO spells out zero as the word `صفر` instead of the digit `۰`, and `int()` on that label crashed the fetch on freezing mornings. The temperature parser now handles Persian number words (including compounds like `بیست و پنج`), `منفی` / signed negatives, and both Persian and Arabic digit sets, returning no reading instead of raising on anything unparseable.
