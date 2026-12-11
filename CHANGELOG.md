@@ -4,6 +4,7 @@
 
 ### Fixed
 
+- **Weather fetch crash on `صفر`** — IRIMO spells out zero as the word `صفر` instead of the digit `۰`, and `int()` on that label crashed the fetch on freezing mornings. The temperature parser now handles Persian number words (including compounds like `بیست و پنج`), `منفی` / signed negatives, and both Persian and Arabic digit sets, returning no reading instead of raising on anything unparseable.
 - Journal-entry category completion preserves the learned keyword ranking while typing instead of overriding it with fuzzy-match strength. Fuzzy matching still filters suggestions and orders unranked catalog entries; command completion (including `st1`) is unchanged.
 
 ## 2.5.0 (2026-10-16)
